@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "mock-browser": "^0.92.14",
-    "three": "^0.185.0",
+    "three": "^0.185.1",
     "ws": "^8.21.0"
   },
   "devDependencies": {
