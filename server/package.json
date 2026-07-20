@@ -11,7 +11,7 @@
   "dependencies": {
     "mock-browser": "^0.92.14",
     "three": "^0.185.0",
-    "ws": "^8.21.0"
+    "ws": "^8.21.1"
   },
   "devDependencies": {
     "esbuild": "^0.28.1"
